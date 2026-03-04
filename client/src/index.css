@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #2563eb;
+  --color-primary-dark: #1e40af;
+  --color-primary-light: #60a5fa;
+
+  --color-secondary: #64748b;
+  --color-accent: #0f172a;
+
+  --color-surface: #ffffff;
+  --color-background: #f1f5f9;
+
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+  --radius-3xl: 1.5rem;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-slate-900 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Enterprise Pro UI Classes - Flattened @apply to avoid Tailwind v4 build errors */
+.enterprise-card {
+  @apply bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-all duration-200;
+}
+
+.btn-primary {
+  @apply px-4 py-2.5 rounded-lg font-semibold text-sm transition-all active:scale-95 bg-primary text-white hover:bg-primary-dark shadow-sm shadow-primary/20;
+}
+
+.btn-secondary {
+  @apply px-4 py-2.5 rounded-lg font-semibold text-sm transition-all active:scale-95 bg-white border border-slate-200 text-slate-700 hover:bg-slate-50;
+}
+
+.form-input {
+  @apply w-full bg-white border border-slate-300 px-4 py-2 rounded-lg outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all text-sm;
+}
+
+/* Column/Grid Layouts */
+.pro-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6;
+}
+
+.badge {
+  @apply px-2.5 py-1 rounded-md text-[10px] font-bold uppercase tracking-wider;
+}
+
+/* Refined Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 rounded-full;
+}
+
+/* Layout utilities */
+.page-container {
+  @apply p-6 lg:p-10 max-w-[1600px] mx-auto;
+}
+
+.header-section {
+  @apply mb-8 flex flex-col md:flex-row md:items-center justify-between gap-4;
+}
+
+/* Custom Component Layouts */
+.item-grid {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6;
+}
